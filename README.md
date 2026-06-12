@@ -1,4 +1,4 @@
-# Loan Approval Prediction System
+# Responsible AI & Model Interpretation to Analyze Loan Approval Prediction System
 
 A modern Flask-based web application for predicting loan approvals using Machine Learning, integrated with Responsible AI techniques including fairness analysis, bias mitigation, and explainability using SHAP and LIME.
 
